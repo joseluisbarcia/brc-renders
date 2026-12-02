@@ -1,0 +1,34 @@
+{
+ "previews": [
+  {
+   "file": "voz-maria-maria-cercana-1.mp3",
+   "generated_voice_id": "kk1ZrPpYZng0qMpdciDC",
+   "design": "maria-cercana"
+  },
+  {
+   "file": "voz-maria-maria-cercana-2.mp3",
+   "generated_voice_id": "sQN9u75m4y7HJSJGsxzx",
+   "design": "maria-cercana"
+  },
+  {
+   "file": "voz-maria-maria-cercana-3.mp3",
+   "generated_voice_id": "oJp4ppdlgvGKyflE88sH",
+   "design": "maria-cercana"
+  },
+  {
+   "file": "voz-maria-maria-chispa-1.mp3",
+   "generated_voice_id": "Ou72leJ5B7nK5znRwqll",
+   "design": "maria-chispa"
+  },
+  {
+   "file": "voz-maria-maria-chispa-2.mp3",
+   "generated_voice_id": "BYSiBF11NnXKh13QQ2Xa",
+   "design": "maria-chispa"
+  },
+  {
+   "file": "voz-maria-maria-chispa-3.mp3",
+   "generated_voice_id": "uyWBW0CmZa95YrQ1tGBM",
+   "design": "maria-chispa"
+  }
+ ]
+}

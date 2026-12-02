@@ -1,0 +1,34 @@
+{
+ "previews": [
+  {
+   "file": "voz-ana-ana-serena-1.mp3",
+   "generated_voice_id": "3rvJiKz2MZoAQFLWBQvV",
+   "design": "ana-serena"
+  },
+  {
+   "file": "voz-ana-ana-serena-2.mp3",
+   "generated_voice_id": "bBg0p37aGSMhRDxBS015",
+   "design": "ana-serena"
+  },
+  {
+   "file": "voz-ana-ana-serena-3.mp3",
+   "generated_voice_id": "ICUkKAsR6PplzXCcIHCq",
+   "design": "ana-serena"
+  },
+  {
+   "file": "voz-ana-ana-directa-1.mp3",
+   "generated_voice_id": "VDcQPW0zbsFImeki5Sfp",
+   "design": "ana-directa"
+  },
+  {
+   "file": "voz-ana-ana-directa-2.mp3",
+   "generated_voice_id": "RbKh2Hlm65tnL9i2FwH5",
+   "design": "ana-directa"
+  },
+  {
+   "file": "voz-ana-ana-directa-3.mp3",
+   "generated_voice_id": "SjEVEBtYe3yXZYoa6ISl",
+   "design": "ana-directa"
+  }
+ ]
+}
