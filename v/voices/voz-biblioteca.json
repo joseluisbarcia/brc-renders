@@ -1,0 +1,64 @@
+{
+ "previews": [
+  {
+   "file": "voz-biblioteca-lib-saramartingentleandl.mp3",
+   "voice_id": "KHCvMklQZZo0O30ERnVn",
+   "name": "Sara Martin - Gentle and Layered",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "middle_aged",
+   "use_case": "informative_educational",
+   "description": "Middle aged Spanish-Castillian female with a gentle & friendly tone. Great for Educational content."
+  },
+  {
+   "file": "voz-biblioteca-lib-saramartinlightintim.mp3",
+   "voice_id": "Ir1QNHvhaJXbAGhT50w3",
+   "name": "Sara Martin - Light, Intimate and Tender",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "middle_aged",
+   "use_case": "narrative_story",
+   "description": "Middle aged Spanish Castillian female. Voice is Sensual & Intimate. Great for romantic narrations."
+  },
+  {
+   "file": "voz-biblioteca-lib-saramartinyoungandre.mp3",
+   "voice_id": "gD1IexrzCvsXPHUuT0s3",
+   "name": "Sara Martin  - Young and Reflective",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "young",
+   "use_case": "conversational",
+   "description": "Young female Spanish-Castillian accent. Suitable for Dialogue and Characters."
+  },
+  {
+   "file": "voz-biblioteca-lib-evadoradowarmsoftand.mp3",
+   "voice_id": "RgXx32WYOGrd7gFNifSf",
+   "name": "Eva Dorado - Warm, Soft and Convincing",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "middle_aged",
+   "use_case": "narrative_story",
+   "description": "Middle aged female with a Warm and soft tone. Peninsular Spanish. Great for narration, audiobooks, youth literature."
+  },
+  {
+   "file": "voz-biblioteca-lib-aitanawarmfriendlyan.mp3",
+   "voice_id": "AxFLn9byyiDbMn5fmyqu",
+   "name": "Aitana - Warm, Friendly and Expressive",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "young",
+   "use_case": "narrative_story",
+   "description": "Aitana's voice is warm, expressive, and unmistakably Spanish. Ideal for storytelling, ads, meditations, and e-learning, she brings a smooth, vibrant tone with e"
+  },
+  {
+   "file": "voz-biblioteca-lib-lydiawarmenergetican.mp3",
+   "voice_id": "SDVJaMLoJa7wc3s2sn7d",
+   "name": "Lydia - Warm, Energetic and Confident",
+   "accent": "peninsular",
+   "gender": "female",
+   "age": "middle_aged",
+   "use_case": "informative_educational",
+   "description": "Warm, dynamic, clear female voice."
+  }
+ ]
+}
