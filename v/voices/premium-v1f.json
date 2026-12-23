@@ -1,0 +1,36 @@
+{
+ "previews": [
+  {
+   "file": "premium-v1f-a-plano.mp3",
+   "text": "Solo un plano."
+  },
+  {
+   "file": "premium-v1f-b-marmol.mp3",
+   "text": "Mármol."
+  },
+  {
+   "file": "premium-v1f-c-roble.mp3",
+   "text": "Roble."
+  },
+  {
+   "file": "premium-v1f-d-laton.mp3",
+   "text": "Latón."
+  },
+  {
+   "file": "premium-v1f-e-luz.mp3",
+   "text": "La luz de la tarde."
+  },
+  {
+   "file": "premium-v1f-f-antes.mp3",
+   "text": "Antes de empezar la obra."
+  },
+  {
+   "file": "premium-v1f-g-noche.mp3",
+   "text": "De noche."
+  },
+  {
+   "file": "premium-v1f-h-realidad.mp3",
+   "text": "Hecho realidad."
+  }
+ ]
+}
