@@ -1,0 +1,24 @@
+{
+ "previews": [
+  {
+   "file": "premium-v1g-a-esto.mp3",
+   "text": "Enséñale esto."
+  },
+  {
+   "file": "premium-v1g-b-lista1.mp3",
+   "text": "La entrada. El salón. La cocina. El comedor."
+  },
+  {
+   "file": "premium-v1g-c-lista2.mp3",
+   "text": "La chimenea. El dormitorio. El vestidor. El baño. La terraza."
+  },
+  {
+   "file": "premium-v1g-d-noche.mp3",
+   "text": "Y de noche."
+  },
+  {
+   "file": "premium-v1g-e-plano.mp3",
+   "text": "De un plano."
+  }
+ ]
+}
